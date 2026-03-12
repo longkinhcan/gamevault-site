@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GameVault • Verified Game Accounts</title>
+  <meta name="description" content="Safe marketplace for premium game accounts – Genshin, Valorant, PUBG, Fortnite, Steam, Roblox and more. Instant delivery & guarantee."/>
+  
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'game-dark': '#0f0f17',
+            'game-primary': '#6366f1',
+            'game-primary-dark': '#4f46e5',
+            'game-accent': '#ec4899',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Alpine.js -->
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; background: #0a0a0f; color: #e5e7eb; }
+    h1, h2, h3 { font-family: 'Orbitron', monospace; }
+  </style>
+</head>
+<body class="bg-game-dark min-h-screen">
+
+  <!-- HEADER / NAV -->
+  <header class="fixed top-0 w-full z-50 bg-black/70 backdrop-blur-lg border-b border-white/5">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="text-2xl font-black text-game-primary tracking-wider">GAMEVAULT</div>
+        <span class="text-xs text-gray-500 font-medium">Market</span>
+      </div>
+
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#games" class="hover:text-game-primary transition">Games</a>
+        <a href="#how" class="hover:text-game-primary transition">How it works</a>
+        <a href="#faq" class="hover:text-game-primary transition">FAQ</a>
+        <a href="#contact" class="hover:text-game-primary transition">Support</a>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <button class="px-4 py-2 rounded-lg bg-white/10 hover:bg-white/15 transition text-sm font-medium">
+          Sign In
+        </button>
+        <button class="px-5 py-2.5 rounded-lg bg-game-primary hover:bg-game-primary-dark transition font-medium shadow-lg shadow-indigo-500/20">
+          Sell Account
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="pt-32 pb-20 px-4">
+    <div class="max-w-5xl mx-auto text-center">
+      <h1 class="text-5xl md:text-7xl font-black tracking-tight mb-6 bg-gradient-to-r from-indigo-400 via-purple-500 to-pink-500 bg-clip-text text-transparent">
+        Premium Game Accounts
+      </h1>
+      
+      <p class="text-xl md:text-2xl text-gray-300 mb-10 max-w-3xl mx-auto">
+        Verified • Hand-checked • Instant delivery<br>
+        <span class="text-game-accent font-semibold">Genshin • Valorant • PUBG • Fortnite • Steam • Roblox • Tarkov • more</span>
+      </p>
+
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#games" 
+           class="px-8 py-4 bg-game-primary hover:bg-game-primary-dark rounded-xl font-bold text-lg shadow-xl shadow-indigo-600/30 transform hover:-translate-y-1 transition">
+          Browse Accounts →
+        </a>
+        <button 
+           class="px-8 py-4 bg-white/10 hover:bg-white/15 rounded-xl font-bold text-lg border border-white/20 backdrop-blur-sm transition">
+          How It Works
+        </button>
+      </div>
+
+      <div class="mt-12 flex justify-center gap-10 text-sm text-gray-400">
+        <div>✓ 7-day warranty</div>
+        <div>✓ 24/7 support</div>
+        <div>✓ 100% safe trades</div>
+        <div>✓ Crypto & card</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAMES GRID -->
+  <section id="games" class="py-20 bg-black/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-4xl md:text-5xl font-black text-center mb-16">
+        Popular <span class="text-game-primary">Categories</span>
+      </h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+
+        <!-- Card example -->
+        <div class="group bg-gradient-to-b from-gray-900 to-black/80 rounded-xl overflow-hidden border border-white/5 hover:border-indigo-500/50 transition-all duration-300 hover:shadow-2xl hover:shadow-indigo-900/20">
+          <div class="h-48 bg-gradient-to-br from-purple-900/40 to-pink-900/30 relative">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <span class="text-6xl opacity-30">Genshin</span>
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="text-xl font-bold mb-2 group-hover:text-game-primary transition">Genshin Impact</h3>
+            <p class="text-gray-400 text-sm mb-4">AR 55–60 • R5 weapons • C6 5★ • EU/NA/ASIA</p>
+            <div class="flex items-baseline gap-2 mb-4">
+              <span class="text-2xl font-black text-game-accent">69–420 $</span>
+              <span class="text-sm text-gray-500">from</span>
+            </div>
+            <button class="w-full py-3 bg-game-primary/90 hover:bg-game-primary rounded-lg font-bold transition">
+              View Accounts →
+            </button>
+          </div>
+        </div>
+
+        <!-- More cards... (copy-paste and change game name) -->
+        <div class="group bg-gradient-to-b from-gray-900 to-black/80 rounded-xl overflow-hidden border border-white/5 hover:border-indigo-500/50 transition-all duration-300 hover:shadow-2xl hover:shadow-indigo-900/20">
+          <div class="h-48 bg-gradient-to-br from-red-900/40 to-orange-900/30 relative">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <span class="text-6xl opacity-30">Valorant</span>
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="text-xl font-bold mb-2 group-hover:text-game-primary transition">Valorant</h3>
+            <p class="text-gray-400 text-sm mb-4">Radiant • Ascendant • Immortal • Skins</p>
+            <div class="flex items-baseline gap-2 mb-4">
+              <span class="text-2xl font-black text-game-accent">45–890 $</span>
+              <span class="text-sm text-gray-500">from</span>
+            </div>
+            <button class="w-full py-3 bg-game-primary/90 hover:bg-game-primary rounded-lg font-bold transition">
+              View Accounts →
+            </button>
+          </div>
+        </div>
+
+        <!-- Add 2–10 more cards yourself -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BADGES / MINI FAQ -->
+  <section class="py-20">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-black mb-16">Why buy from <span class="text-game-primary">GameVault</span>?</h2>
+
+      <div class="grid md:grid-cols-3 gap-10">
+        <div>
+          <div class="text-5xl mb-4">✓</div>
+          <h3 class="text-xl font-bold mb-3">Verified Accounts</h3>
+          <p class="text-gray-400">Every account manually checked before listing</p>
+        </div>
+        <div>
+          <div class="text-5xl mb-4">🛡️</div>
+          <h3 class="text-xl font-bold mb-3">7-Day Guarantee</h3>
+          <p class="text-gray-400">Email & password change fail = full refund</p>
+        </div>
+        <div>
+          <div class="text-5xl mb-4">💰</div>
+          <h3 class="text-xl font-bold mb-3">Best Prices 2025</h3>
+          <p class="text-gray-400">We beat most competitors or refund difference</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/5 py-12 bg-black/40">
+    <div class="max-w-7xl mx-auto px-6 text-center text-gray-500 text-sm">
+      <p>GameVault © 2026 • For educational & demonstration purposes only</p>
+      <p class="mt-2">We do not encourage or support violating game ToS. Use at your own risk.</p>
+      <div class="mt-6 flex justify-center gap-8">
+        <a href="#" class="hover:text-white transition">Telegram</a>
+        <a href="#" class="hover:text-white transition">Discord</a>
+        <a href="#" class="hover:text-white transition">Terms</a>
+        <a href="#" class="hover:text-white transition">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
